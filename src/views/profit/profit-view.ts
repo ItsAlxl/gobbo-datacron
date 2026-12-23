@@ -5,6 +5,7 @@ import { MONEY_FORMAT_OPTIONS, ProfitModel, type IProfitItemModel } from "./prof
 import { GenericNumericInput } from "../../components/generic-numeric-input"
 import { LocalizedElement } from "../../localize/preact"
 import { ProfileSelect } from "../../components/profile-select"
+import { StickyGridHeader } from "../../components/sticky-grid-header"
 
 const profitModel = new ProfitModel()
 
@@ -18,27 +19,37 @@ function createProfitItem(item: IProfitItemModel) {
 	const remove = useCallback(() => profitModel.removeItem(item), [item])
 
 	return html`
-		<button class="btn btn-square btn-neutral justify-self-start" onclick=${remove}>
+		<button class="btn btn-square btn-neutral justify-self-start my-2" onclick=${remove}>
 			<span class="iconify-[tabler--x]"></span>
 		</button>
 		<${GenericTextInput} class="w-full" value=${item.title} setter=${item.setTitle}/>
 		<${GenericNumericInput} value=${item.fragCost} setter=${item.setCost} min=0/>
 		<${GenericNumericInput} value=${item.creditSale} setter=${item.setSale} min=0/>
 		<div class="font-mono p-1 ${isBest ? "ring-2 ring-secondary" : ""}">${item.displayCpf}</div>
-		<div class="font-mono">${diff.toLocaleString(undefined, MONEY_FORMAT_OPTIONS)}</div>
+		<div class="font-mono pr-2">${diff.toLocaleString(undefined, MONEY_FORMAT_OPTIONS)}</div>
 	`
 }
 
 export function ProfitView() {
 	return html`
 		<${ProfileSelect} class="self-start" profileGroup=${profitModel.profileGroup}/>
-		<div class="grid grid-cols-[0.5fr_4fr_2fr_2fr_2fr_3fr] w-full gap-3 justify-items-end items-center">
-			<div></div>
-			<${LocalizedElement} class="justify-self-center" tr="profit_title"/>
-			<${LocalizedElement} class="justify-self-center" tr="profit_cost"/>
-			<${LocalizedElement} class="justify-self-center" tr="profit_sale"/>
-			<${LocalizedElement} tr="profit_cpf"/>
-			<${LocalizedElement} tr="profit_compete"/>
+		<div class="grid grid-cols-[0.5fr_4fr_2fr_2fr_2fr_3fr] w-full justify-items-end items-center">
+			<${StickyGridHeader} class="items-center"/>
+			<${StickyGridHeader} class="items-center">
+				<${LocalizedElement} class="justify-self-center" tr="profit_title"/>
+			<//>
+			<${StickyGridHeader} class="items-center">
+				<${LocalizedElement} class="justify-self-center" tr="profit_cost"/>
+			<//>
+			<${StickyGridHeader} class="items-center">
+				<${LocalizedElement} class="justify-self-center" tr="profit_sale"/>
+			<//>
+			<${StickyGridHeader} class="items-end">
+				<${LocalizedElement} tr="profit_cpf"/>
+			<//>
+			<${StickyGridHeader} class="items-end pr-2">
+				<${LocalizedElement} tr="profit_compete"/>
+			<//>
 			${profitModel.items.value.map(createProfitItem)}
 		</div>
 		<button class="btn btn-square btn-neutral mt-2" onclick=${profitModel.addItem}>

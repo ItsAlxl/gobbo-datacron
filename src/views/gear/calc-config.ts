@@ -5,6 +5,8 @@ import { beginSaver, finishSaver, updaterSignal, type SaveTarget } from "../../s
 type SavedCalcConfig = [number, number, number]
 const saver = beginSaver("gcalc")
 
+export const forGameVer = constants.forGameVer
+
 export const statPercLimit = updaterSignal(saver, constants.percentageLimit)
 export function setStatPercLimit(l: number) {
 	statPercLimit.value = l

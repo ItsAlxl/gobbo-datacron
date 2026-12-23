@@ -1,7 +1,7 @@
 {
   "name": "gobbo-datacron",
   "private": true,
-  "version": "0.0.4",
+  "version": "0.0.5",
   "type": "module",
   "scripts": {
     "dev": "vite",
@@ -9,6 +9,7 @@
     "preview": "vite preview"
   },
   "devDependencies": {
+    "@iconify-json/game-icons": "^1.2.4",
     "@iconify-json/tabler": "^1.2.38",
     "@iconify/tailwind4": "^1.2.3",
     "@preact/signals": "^2.11.2",

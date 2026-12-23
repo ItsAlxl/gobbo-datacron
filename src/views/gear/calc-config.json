@@ -1,6 +1,7 @@
 {
 	"percentageLimit": 30,
-	"maxLevel": 80,
+	"maxLevel": 85,
 	"exponentDenomFactor": 3.2,
-	"exponentBase": 0.9666666666666667
+	"exponentBase": 0.9666666666666667,
+	"forGameVer": "8.0"
 }

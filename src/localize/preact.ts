@@ -13,7 +13,7 @@ function itemToVnode(item: TranslatedItem) {
 }
 
 export function trVnodes(k: string, ctx: TranslateContext = undefined, locale: string | undefined = undefined) {
-	return trRaw(k, ctx, locale).map(p => html`<div>${p.map(itemToVnode)}</div>`)
+	return trRaw(k, ctx, locale).map(p => html`<span>${p.map(itemToVnode)}</span>`)
 }
 
 export function LocalizedElement(props: { tr: string, tag?: string, ctx?: TranslateContext, class?: string, value?: string, disabled?: boolean, onclick?: (e: PointerEvent) => void }) {

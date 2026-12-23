@@ -1,144 +1,91 @@
 {
 	"mainhand": {
 		"crit": [
-			"boltblaster",
-			"forcehealer",
-			"forcelord",
-			"medtech",
-			"mender",
-			"pummeler",
-			"targeter"
+			"decimator",
+			"lifebinder",
+			"quickstrike"
 		],
 		"shield": [
-			"bulwark",
-			"demolisher",
-			"duelist"
+			"everguard",
+			"guardkeeper"
 		]
 	},
 	"offhand": {
 		"alac": [
-			"boltblaster",
-			"forcehealer",
-			"forcelord",
-			"medtech",
-			"mender",
-			"pummeler",
-			"targeter"
+			"decimator",
+			"lifebinder",
+			"quickstrike"
 		],
 		"abs": [
-			"bulwark",
-			"demolisher",
-			"duelist"
+			"everguard",
+			"guardkeeper"
 		]
 	},
 	"head": {
 		"acc": [
-			"forcelord",
-			"targeter"
+			"decimator",
+			"quickstrike"
 		],
 		"alac": [
-			"boltblaster",
-			"medtech",
-			"pummeler"
-		],
-		"crit": [
-			"forcehealer",
-			"mender"
-		],
-		"shield": [
-			"bulwark",
-			"duelist"
+			"lifebinder"
 		],
 		"abs": [
-			"demolisher"
+			"everguard",
+			"guardkeeper"
 		]
 	},
 	"chest": {
-		"acc": [
-			"boltblaster",
-			"forcelord"
-		],
 		"alac": [
-			"medtech",
-			"pummeler",
-			"targeter"
+			"lifebinder"
 		],
 		"crit": [
-			"forcehealer",
-			"mender"
+			"decimator",
+			"quickstrike"
 		],
 		"shield": [
-			"demolisher"
-		],
-		"abs": [
-			"bulwark",
-			"duelist"
+			"everguard",
+			"guardkeeper"
 		]
 	},
-	"gloves": {
-		"acc": [
-			"pummeler"
-		],
+	"hands": {
 		"alac": [
-			"forcehealer",
-			"mender",
-			"targeter"
+			"decimator",
+			"quickstrike"
 		],
 		"crit": [
-			"boltblaster",
-			"forcelord",
-			"medtech"
-		],
-		"shield": [
-			"bulwark",
-			"demolisher"
+			"lifebinder"
 		],
 		"abs": [
-			"duelist"
+			"guardkeeper"
+		],
+		"shield": [
+			"everguard"
 		]
 	},
-	"pants": {
+	"legs": {
 		"acc": [
-			"boltblaster",
-			"pummeler"
+			"decimator",
+			"quickstrike"
 		],
 		"alac": [
-			"forcehealer",
-			"forcelord",
-			"mender"
-		],
-		"crit": [
-			"medtech",
-			"targeter"
-		],
-		"shield": [
-			"duelist"
+			"lifebinder"
 		],
 		"abs": [
-			"bulwark",
-			"demolisher"
+			"everguard",
+			"guardkeeper"
 		]
 	},
-	"boots": {
-		"acc": [
-			"targeter"
-		],
+	"feet": {
 		"alac": [
-			"boltblaster",
-			"forcelord",
-			"mender"
+			"quickstrike"
 		],
 		"crit": [
-			"forcehealer",
-			"medtech",
-			"pummeler"
+			"decimator",
+			"lifebinder"
 		],
 		"shield": [
-			"bulwark",
-			"demolisher"
-		],
-		"abs": [
-			"duelist"
+			"everguard",
+			"guardkeeper"
 		]
 	}
 }

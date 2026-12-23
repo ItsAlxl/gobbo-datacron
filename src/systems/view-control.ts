@@ -5,8 +5,9 @@ import { HomeView } from "../views/home/home-view"
 import { BountyView } from "../views/bounties/bounties-view"
 import { ValorView } from "../views/valor/valor-view"
 import { ProfitView } from "../views/profit/profit-view"
+import { FittedView } from "../views/fitted/fitted-view"
 
-export const ViewNames = ["home", "gear", "bounties", "valor", "profit"] as const
+export const ViewNames = ["home", "gear", "fitted", "bounties", "valor", "profit"] as const
 export type ViewIdent = typeof ViewNames[number]
 
 const startingView = new URLSearchParams(window.location.search).get("v") as ViewIdent | null
@@ -43,6 +44,7 @@ function createViewData(ident: ViewIdent, render: () => VNode | VNode[], icon: s
 export const Views: Record<ViewIdent, ViewData> = {
 	home: createViewData("home", HomeView, "iconify-[tabler--home]"),
 	gear: createViewData("gear", GearView, "iconify-[tabler--user-shield]"),
+	fitted: createViewData("fitted", FittedView, "iconify-[tabler--hanger]"),
 	bounties: createViewData("bounties", BountyView, "iconify-[tabler--viewfinder]"),
 	valor: createViewData("valor", ValorView, "iconify-[tabler--swords]"),
 	profit: createViewData("profit", ProfitView, "iconify-[tabler--scale]"),

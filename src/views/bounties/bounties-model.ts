@@ -76,9 +76,6 @@ export const BountiesModel = createModel<IBountiesModel>(() => {
 			return score
 		})
 	}
-	targets.d3x.killed.subscribe(() => {
-
-	})
 
 	return {
 		targets,
