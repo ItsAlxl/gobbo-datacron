@@ -53,8 +53,7 @@ export function BountyView() {
 	return html`
 		<div class="grid grid-cols-[repeat(3,auto)_repeat(6,1fr)] gap-3 place-items-center">
 			${BountyTargets.map(createRow)}
-			<div></div>
-			<div class="iconify-[tabler--prison]"></div>
+			<div class="col-start-2 iconify-[tabler--prison]"></div>
 			<div class="iconify-[tabler--skull]"></div>
 			${BountyPlanets.map(createPlanetHeader)}
 			<${LocalizedElement} tr="bounty_score" class="justify-self-end col-span-3"/>

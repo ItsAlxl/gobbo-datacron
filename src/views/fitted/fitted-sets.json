@@ -1,0 +1,5265 @@
+{
+	"Adarian Double-Stitched MK-B": {
+		"dupes": [
+			"Adarian Pleated MK-B",
+			"Ithorian Pleated MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Adarian Layered": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Ithorian Layered MK-B",
+			"Ithorian Padded"
+		]
+	},
+	"Adarian Layered MK-B": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Adarian Mining": {
+		"dupes": [
+			"Ithorian Mining"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Hypercloth",
+			"Alderaanian Thermoweave",
+			"Hapani Zeyd-Cloth",
+			"Happani Scout's"
+		]
+	},
+	"Adarian Mining MK-B": {
+		"dupes": [
+			"Ithorian Mining MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Adarian Nerf-Herder's": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Padded"
+		]
+	},
+	"Adarian Nylite": {
+		"dupes": [
+			"Ithorian Nylite"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Adarian Nylite MK-B": {
+		"dupes": [
+			"Ithorian Nylite MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Adarian Padded": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Nerf-Herder's"
+		]
+	},
+	"Adarian Pleated": {
+		"dupes": [
+			"Ithorian Pleated"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Adarian Pleated MK-B": {
+		"dupes": [
+			"Adarian Double-Stitched MK-B",
+			"Ithorian Pleated MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Aeien Silk": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Aeien Silk MK-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Alderaanian Brocart": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Hapani Brocart"
+		]
+	},
+	"Alderaanian Consulate": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Hapani Chancery"
+		]
+	},
+	"Alderaanian Demicot": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Mythra",
+			"Hapani Clusterweave",
+			"Hapani Demicot"
+		]
+	},
+	"Alderaanian Hypercloth": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Mining",
+			"Alderaanian Thermoweave",
+			"Hapani Zeyd-Cloth",
+			"Happani Scout's",
+			"Ithorian Mining"
+		]
+	},
+	"Alderaanian Mythra": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Demicot",
+			"Hapani Clusterweave",
+			"Hapani Demicot"
+		]
+	},
+	"Alderaanian Norris": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Hapani Norris",
+			"Saladar Systems Enigmatic"
+		]
+	},
+	"Alderaanian Synthsilk": {
+		"dupes": [
+			"Hapani Synthsilk"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Captain's"
+		]
+	},
+	"Alderaanian Thermoweave": {
+		"dupes": [
+			"Happani Scout's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Mining",
+			"Alderaanian Hypercloth",
+			"Hapani Zeyd-Cloth",
+			"Ithorian Mining"
+		]
+	},
+	"Arakyd Industries Assault": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"ArmaTek Assault",
+			"Blastguard MKII"
+		]
+	},
+	"Arakyd Industries Commando": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Duros Bronzium",
+			"Mabari Battle",
+			"Mabari Duranium",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Arakyd Industries Durasteel": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"ArmaTek Turadium",
+			"Heavy Anticoncussion"
+		]
+	},
+	"Arakyd Industries Zal Alloy": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"ArmaTek Frasium"
+		]
+	},
+	"ArmaTek Assault": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Assault",
+			"Blastguard MKII"
+		]
+	},
+	"ArmaTek Beryllius": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Duros Bronzium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Mabari Duranium",
+			"Trandoshan Bronzium"
+		]
+	},
+	"ArmaTek Frasium": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Zal Alloy"
+		]
+	},
+	"ArmaTek Turadium": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Durasteel",
+			"Heavy Anticoncussion"
+		]
+	},
+	"Artifact Adascorp (Agent)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact Adascorp (Bounty Hunter)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact Arakyd Industries": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Blastguard",
+			"Dantoonian Commando",
+			"Kuati Beryllius MKII",
+			"Kuati Blastguard"
+		]
+	},
+	"Artifact InterroTek": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact Pravaat (Sith Inquisitor)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact Pravaat (Trooper)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact TholCorp (Jedi Consular)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Artifact TholCorp (Sith Warrior)": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Balmorran Battle": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Duranium",
+			"Duros Bronzium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Mabari Duranium",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Balmorran Blastguard": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Duros Bolted",
+			"Duros Plastiform",
+			"Mabari Blastguard",
+			"Trandoshan Bolted",
+			"Trandoshan Duraplate",
+			"Trandoshan Plastiform"
+		]
+	},
+	"Balmorran Blastguard MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Balmorran Braceman's": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Tionese Patroller's",
+			"Trandoshan Heavy"
+		]
+	},
+	"Balmorran Duranium": {
+		"dupes": [
+			"Mabari Duranium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Duros Bronzium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Balmorran Durasteel": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Balmorran Heavy Exoskeletal": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Tionese Patroller's",
+			"Trandoshan Heavy"
+		]
+	},
+	"Balmorran Infantry": {
+		"dupes": [
+			"Tionese Duranium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Polyfibe",
+			"Duros Laminated",
+			"Tionese Blastguard",
+			"Trandoshan Laminated"
+		]
+	},
+	"Balmorran Patroller's": {
+		"dupes": [
+			"Mabari Patroller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Duros Desh",
+			"Trandoshan Desh"
+		]
+	},
+	"Balmorran Plasteel": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Balmorran Plastoid": {
+		"dupes": [
+			"Tionese Patroller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Trandoshan Heavy"
+		]
+	},
+	"Balmorran Polyfibe": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Infantry",
+			"Duros Laminated",
+			"Tionese Blastguard",
+			"Tionese Duranium",
+			"Trandoshan Laminated"
+		]
+	},
+	"Blastguard MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Assault",
+			"ArmaTek Assault"
+		]
+	},
+	"Blastguard MKII-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Tionese Patroller's",
+			"Trandoshan Heavy"
+		]
+	},
+	"Blastguard MKIV": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Bonadon Banded": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Flak"
+		]
+	},
+	"Bonadon Callacord": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Rigorcord",
+			"Light Anticoncussion MK-B"
+		]
+	},
+	"Bonadon Combat": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Fiber Mesh",
+			"Bonadon Light Exoskeletal",
+			"Bonadon Sector Ranger's"
+		]
+	},
+	"Bonadon Fiber Mesh": {
+		"dupes": [
+			"Bonadon Sector Ranger's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Combat",
+			"Bonadon Light Exoskeletal",
+			"Systech Molytex"
+		]
+	},
+	"Bonadon Flak": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Banded"
+		]
+	},
+	"Bonadon Guardsman's": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Bonadon Lacquer Mesh": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Riot Queller's"
+		]
+	},
+	"Bonadon Light Exoskeletal": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Combat",
+			"Bonadon Fiber Mesh",
+			"Bonadon Sector Ranger's",
+			"Systech Molytex"
+		]
+	},
+	"Bonadon Military": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Trellised"
+		]
+	},
+	"Bonadon Neo-Leather": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Skirmish"
+		]
+	},
+	"Bonadon Ribbed": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Bonadon Rigorcord": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Callacord",
+			"Light Anticoncussion MK-B"
+		]
+	},
+	"Bonadon Riot Queller's": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Lacquer Mesh"
+		]
+	},
+	"Bonadon Sector Ranger's": {
+		"dupes": [
+			"Bonadon Fiber Mesh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Combat",
+			"Bonadon Light Exoskeletal",
+			"Systech Molytex"
+		]
+	},
+	"Bonadon Skirmish": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Neo-Leather"
+		]
+	},
+	"Bonadon Trellised": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Military"
+		]
+	},
+	"Bovin Blastguard MKIV": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Frasium MKII",
+			"Mantellian Zal Alloy"
+		]
+	},
+	"Bovin Flak MKIV": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Bovin Heavy Anticoncussion MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Braceman's",
+			"Dantoonian Turadium MKII",
+			"Mantellian Braceman's",
+			"Mantellian Durasteel"
+		]
+	},
+	"Bovin Light Anticoncussion MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Captain's": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Synthsilk",
+			"Hapani Synthsilk"
+		]
+	},
+	"Captain's MK-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Cerean Bantha": {
+		"dupes": [
+			"Cerean Leatheris Jacket"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Pilot's",
+			"Cerean Synthleather"
+		]
+	},
+	"Cerean Braided": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Raider's"
+		]
+	},
+	"Cerean Frilled Leatheris": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Cerean Leatheris Jacket": {
+		"dupes": [
+			"Cerean Bantha"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Pilot's",
+			"Cerean Synthleather"
+		]
+	},
+	"Cerean Pilot's": {
+		"dupes": [
+			"Cerean Synthleather"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Bantha",
+			"Cerean Leatheris Jacket"
+		]
+	},
+	"Cerean Raider's": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Braided"
+		]
+	},
+	"Cerean Street": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Cerean Synthleather": {
+		"dupes": [
+			"Cerean Pilot's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Bantha",
+			"Cerean Leatheris Jacket"
+		]
+	},
+	"Cerean Tracker's": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Wraidskin",
+			"Echani Duraplate",
+			"Gamorrean Frilled Leatheris",
+			"Gamorrean Street"
+		]
+	},
+	"Cerean Wraidskin": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Tracker's",
+			"Echani Duraplate",
+			"Gamorrean Frilled Leatheris",
+			"Gamorrean Street"
+		]
+	},
+	"Cinnagar Aristocrat's": {
+		"dupes": [
+			"Cinnagar Demicot"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Brocart": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Senator's"
+		]
+	},
+	"Cinnagar Chancery": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Clusterweave",
+			"Cinnagar Mythra",
+			"Colla Designs Consulate"
+		]
+	},
+	"Cinnagar Clusterweave": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Chancery",
+			"Cinnagar Mythra",
+			"Colla Designs Consulate"
+		]
+	},
+	"Cinnagar Demicot": {
+		"dupes": [
+			"Cinnagar Aristocrat's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Engineer's": {
+		"dupes": [
+			"Cinnagar Synthsilk"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Hypercloth",
+			"Cinnagar Zeyd-Cloth"
+		]
+	},
+	"Cinnagar Expeditionary": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Hypercloth": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Engineer's",
+			"Cinnagar Synthsilk",
+			"Cinnagar Zeyd-Cloth"
+		]
+	},
+	"Cinnagar Mythra": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Chancery",
+			"Cinnagar Clusterweave",
+			"Colla Designs Consulate"
+		]
+	},
+	"Cinnagar Norris": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Scout's": {
+		"dupes": [
+			"Cinnagar Thermoweave"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Senator's": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Brocart"
+		]
+	},
+	"Cinnagar Synthsilk": {
+		"dupes": [
+			"Cinnagar Engineer's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Hypercloth",
+			"Cinnagar Zeyd-Cloth"
+		]
+	},
+	"Cinnagar Thermoweave": {
+		"dupes": [
+			"Cinnagar Scout's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Ithorian Pleated MK-B",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Cinnagar Zeyd-Cloth": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Engineer's",
+			"Cinnagar Hypercloth",
+			"Cinnagar Synthsilk"
+		]
+	},
+	"Colla Designs Consulate": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Chancery",
+			"Cinnagar Clusterweave",
+			"Cinnagar Mythra"
+		]
+	},
+	"Czerka Corps Molytex": {
+		"dupes": [
+			"Sleheyron Riot Queller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Lacquer Mesh"
+		]
+	},
+	"Dantoonian Assault": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Durasteel",
+			"Dantoonian Zal Alloy",
+			"Kuati Assault",
+			"Kuati Frasium MKII",
+			"Kuati Turadium"
+		]
+	},
+	"Dantoonian Battle": {
+		"dupes": [
+			"Kuati Battle"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Heavy Anticoncussion MKII"
+		]
+	},
+	"Dantoonian Beryllius MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Mantellian Commando"
+		]
+	},
+	"Dantoonian Blastguard": {
+		"dupes": [
+			"Kuati Blastguard"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Artifact Arakyd Industries",
+			"Dantoonian Commando",
+			"Kuati Beryllius MKII"
+		]
+	},
+	"Dantoonian Braceman's": {
+		"dupes": [
+			"Mantellian Braceman's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Heavy Anticoncussion MKII",
+			"Dantoonian Turadium MKII",
+			"Mantellian Durasteel"
+		]
+	},
+	"Dantoonian Callacord MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Duranium",
+			"Dantoonian Fiber Mesh",
+			"Kuati Duranium",
+			"Mantellian Sector Ranger"
+		]
+	},
+	"Dantoonian Commando": {
+		"dupes": [
+			"Kuati Beryllius MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Artifact Arakyd Industries",
+			"Dantoonian Blastguard",
+			"Kuati Blastguard"
+		]
+	},
+	"Dantoonian Duranium": {
+		"dupes": [
+			"Dantoonian Fiber Mesh",
+			"Kuati Duranium",
+			"Mantellian Sector Ranger"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Callacord MKII"
+		]
+	},
+	"Dantoonian Durasteel": {
+		"dupes": [
+			"Kuati Turadium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Assault",
+			"Dantoonian Zal Alloy",
+			"Kuati Assault",
+			"Kuati Frasium MKII"
+		]
+	},
+	"Dantoonian Fiber Mesh": {
+		"dupes": [
+			"Dantoonian Duranium",
+			"Kuati Duranium",
+			"Mantellian Sector Ranger"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Callacord MKII"
+		]
+	},
+	"Dantoonian Flak": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Neo-leather MKII",
+			"Mantellian Banded",
+			"Mantellian Skirmish"
+		]
+	},
+	"Dantoonian Frasium MKII": {
+		"dupes": [
+			"Mantellian Zal Alloy"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Blastguard MKIV"
+		]
+	},
+	"Dantoonian Infantry": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Heavy",
+			"Echani Wraidskin",
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's",
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		]
+	},
+	"Dantoonian Jerba Leather MKII": {
+		"dupes": [
+			"Mantellian Light Exoskeletal"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Lacquer Mesh",
+			"Flak MKIV",
+			"Mantellian Riot Queller's"
+		]
+	},
+	"Dantoonian Lacquer Mesh": {
+		"dupes": [
+			"Mantellian Riot Queller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Jerba Leather MKII",
+			"Flak MKIV",
+			"Mantellian Light Exoskeletal"
+		]
+	},
+	"Dantoonian Neo-leather MKII": {
+		"dupes": [
+			"Mantellian Skirmish"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Flak",
+			"Mantellian Banded"
+		]
+	},
+	"Dantoonian Patroller's": {
+		"dupes": [
+			"Mantellian Guardsman's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Ribbed",
+			"Echani Dense",
+			"Echani Pilot's",
+			"Kuati Patroller's"
+		]
+	},
+	"Dantoonian Plasteel": {
+		"dupes": [
+			"Mantellian Plasteel"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Riveted",
+			"Echani Synthleather",
+			"Gamorrean Pilot's",
+			"Gamorrean Riveted"
+		]
+	},
+	"Dantoonian Plastoid": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Kuati Ribbed",
+			"Mantellian Plastoid"
+		]
+	},
+	"Dantoonian Polyfibe": {
+		"dupes": [
+			"Mantellian Polyfibe"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Dantoonian Ribbed": {
+		"dupes": [
+			"Kuati Patroller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Patroller's",
+			"Echani Dense",
+			"Echani Pilot's",
+			"Mantellian Guardsman's"
+		]
+	},
+	"Dantoonian Trellised": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Herloss Enigmatic Force",
+			"Mantellian Military"
+		]
+	},
+	"Dantoonian Turadium MKII": {
+		"dupes": [
+			"Mantellian Durasteel"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Heavy Anticoncussion MKII",
+			"Dantoonian Braceman's",
+			"Mantellian Braceman's"
+		]
+	},
+	"Dantoonian Zal Alloy": {
+		"dupes": [
+			"Kuati Frasium MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Assault",
+			"Dantoonian Durasteel",
+			"Kuati Assault",
+			"Kuati Turadium"
+		]
+	},
+	"Duros Bolted": {
+		"dupes": [
+			"Duros Plastiform"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Mabari Blastguard",
+			"Trandoshan Bolted",
+			"Trandoshan Duraplate",
+			"Trandoshan Plastiform"
+		]
+	},
+	"Duros Bronzium": {
+		"dupes": [
+			"Trandoshan Bronzium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Mabari Duranium"
+		]
+	},
+	"Duros Dense": {
+		"dupes": [
+			"Trandoshan Dense"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Duros Desh": {
+		"dupes": [
+			"Trandoshan Desh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Patroller's",
+			"Mabari Patroller's"
+		]
+	},
+	"Duros Duraplate": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Duros Heavy": {
+		"dupes": [
+			"Trandoshan Heavy"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Tionese Patroller's"
+		]
+	},
+	"Duros Laminated": {
+		"dupes": [
+			"Trandoshan Laminated"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Infantry",
+			"Balmorran Polyfibe",
+			"Tionese Blastguard",
+			"Tionese Duranium"
+		]
+	},
+	"Duros Plastiform": {
+		"dupes": [
+			"Duros Bolted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Mabari Blastguard",
+			"Trandoshan Bolted",
+			"Trandoshan Duraplate",
+			"Trandoshan Plastiform"
+		]
+	},
+	"Duros Plastiplate": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Duros Riveted": {
+		"dupes": [
+			"Trandoshan Riveted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Echani Bantha Hide": {
+		"dupes": [
+			"Gamorrean Bolted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Street",
+			"Gamorrean Plastiplate"
+		]
+	},
+	"Echani Bolted": {
+		"dupes": [
+			"Echani Plastiform",
+			"Gamorrean Bantha Hide"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Echani Braided": {
+		"dupes": [
+			"Gamorrean Laminated",
+			"Gamorrean Raider's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Laminated"
+		]
+	},
+	"Echani Bronzium": {
+		"dupes": [
+			"Gamorrean Braided"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Raider's",
+			"Gamorrean Bronzium"
+		]
+	},
+	"Echani Dense": {
+		"dupes": [
+			"Echani Pilot's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Patroller's",
+			"Dantoonian Ribbed",
+			"Kuati Patroller's",
+			"Mantellian Guardsman's"
+		]
+	},
+	"Echani Desh": {
+		"dupes": [
+			"Echani Tracker's",
+			"Gamorrean Desh"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Echani Duraplate": {
+		"dupes": [
+			"Gamorrean Frilled Leatheris",
+			"Gamorrean Street"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Tracker's",
+			"Cerean Wraidskin"
+		]
+	},
+	"Echani Frilled Leatheris": {
+		"dupes": [
+			"Gamorrean Plastiform"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Leatheris",
+			"Gamorrean Duraplate"
+		]
+	},
+	"Echani Heavy": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Wraidskin",
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's",
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		]
+	},
+	"Echani Laminated": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Braided",
+			"Gamorrean Laminated",
+			"Gamorrean Raider's"
+		]
+	},
+	"Echani Leatheris": {
+		"dupes": [
+			"Gamorrean Duraplate"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Frilled Leatheris",
+			"Gamorrean Plastiform"
+		]
+	},
+	"Echani Pilot's": {
+		"dupes": [
+			"Echani Dense"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Patroller's",
+			"Dantoonian Ribbed",
+			"Kuati Patroller's",
+			"Mantellian Guardsman's"
+		]
+	},
+	"Echani Plastiform": {
+		"dupes": [
+			"Echani Bolted",
+			"Gamorrean Bantha Hide"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Echani Raider's": {
+		"dupes": [
+			"Gamorrean Bronzium"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Bronzium",
+			"Gamorrean Braided"
+		]
+	},
+	"Echani Riveted": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plasteel",
+			"Echani Synthleather",
+			"Gamorrean Pilot's",
+			"Gamorrean Riveted",
+			"Mantellian Plasteel"
+		]
+	},
+	"Echani Street": {
+		"dupes": [
+			"Gamorrean Plastiplate"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Bantha Hide",
+			"Gamorrean Bolted"
+		]
+	},
+	"Echani Synthleather": {
+		"dupes": [
+			"Gamorrean Pilot's",
+			"Gamorrean Riveted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plasteel",
+			"Echani Riveted",
+			"Mantellian Plasteel"
+		]
+	},
+	"Echani Tracker's": {
+		"dupes": [
+			"Echani Desh",
+			"Gamorrean Desh"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Echani Wraidskin": {
+		"dupes": [
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		]
+	},
+	"Efficient Outlander": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Vigilant Outlander MK-2"
+		]
+	},
+	"Exile's": {
+		"dupes": [
+			"Wanderer's MK-2"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Savant"
+		]
+	},
+	"Exile's MK-2": {
+		"dupes": [
+			"Trickster's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Efficient"
+		]
+	},
+	"Flak MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Banded",
+			"Sleheyron Combat",
+			"Sleheyron Flak",
+			"Sleheyron Jerba Leather"
+		]
+	},
+	"Flak MKIII-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Flak MKIV": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Jerba Leather MKII",
+			"Dantoonian Lacquer Mesh",
+			"Mantellian Light Exoskeletal",
+			"Mantellian Riot Queller's"
+		]
+	},
+	"Gamorrean Bantha Hide": {
+		"dupes": [
+			"Echani Bolted",
+			"Echani Plastiform"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Gamorrean Bolted": {
+		"dupes": [
+			"Echani Bantha Hide"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Street",
+			"Gamorrean Plastiplate"
+		]
+	},
+	"Gamorrean Braided": {
+		"dupes": [
+			"Echani Bronzium"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Raider's",
+			"Gamorrean Bronzium"
+		]
+	},
+	"Gamorrean Bronzium": {
+		"dupes": [
+			"Echani Raider's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Bronzium",
+			"Gamorrean Braided"
+		]
+	},
+	"Gamorrean Desh": {
+		"dupes": [
+			"Echani Desh",
+			"Echani Tracker's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Gamorrean Duraplate": {
+		"dupes": [
+			"Echani Leatheris"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Frilled Leatheris",
+			"Gamorrean Plastiform"
+		]
+	},
+	"Gamorrean Frilled Leatheris": {
+		"dupes": [
+			"Echani Duraplate",
+			"Gamorrean Street"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Tracker's",
+			"Cerean Wraidskin"
+		]
+	},
+	"Gamorrean Heavy": {
+		"dupes": [
+			"Echani Wraidskin",
+			"Gamorrean Tracker's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		]
+	},
+	"Gamorrean Laminated": {
+		"dupes": [
+			"Echani Braided",
+			"Gamorrean Raider's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Laminated"
+		]
+	},
+	"Gamorrean Pilot's": {
+		"dupes": [
+			"Echani Synthleather",
+			"Gamorrean Riveted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plasteel",
+			"Echani Riveted",
+			"Mantellian Plasteel"
+		]
+	},
+	"Gamorrean Plastiform": {
+		"dupes": [
+			"Echani Frilled Leatheris"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Leatheris",
+			"Gamorrean Duraplate"
+		]
+	},
+	"Gamorrean Plastiplate": {
+		"dupes": [
+			"Echani Street"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Bantha Hide",
+			"Gamorrean Bolted"
+		]
+	},
+	"Gamorrean Raider's": {
+		"dupes": [
+			"Echani Braided",
+			"Gamorrean Laminated"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Laminated"
+		]
+	},
+	"Gamorrean Riveted": {
+		"dupes": [
+			"Echani Synthleather",
+			"Gamorrean Pilot's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plasteel",
+			"Echani Riveted",
+			"Mantellian Plasteel"
+		]
+	},
+	"Gamorrean Street": {
+		"dupes": [
+			"Echani Duraplate",
+			"Gamorrean Frilled Leatheris"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cerean Tracker's",
+			"Cerean Wraidskin"
+		]
+	},
+	"Gamorrean Tracker's": {
+		"dupes": [
+			"Echani Wraidskin",
+			"Gamorrean Heavy"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		]
+	},
+	"Hapani Brocart": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Brocart"
+		]
+	},
+	"Hapani Chancery": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Consulate"
+		]
+	},
+	"Hapani Clusterweave": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Demicot",
+			"Alderaanian Mythra",
+			"Hapani Demicot"
+		]
+	},
+	"Hapani Demicot": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Demicot",
+			"Alderaanian Mythra",
+			"Hapani Clusterweave"
+		]
+	},
+	"Hapani Norris": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Norris",
+			"Saladar Systems Enigmatic"
+		]
+	},
+	"Hapani Synthsilk": {
+		"dupes": [
+			"Alderaanian Synthsilk"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Captain's"
+		]
+	},
+	"Hapani Zeyd-Cloth": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Mining",
+			"Alderaanian Hypercloth",
+			"Alderaanian Thermoweave",
+			"Happani Scout's",
+			"Ithorian Mining"
+		]
+	},
+	"Happani Scout's": {
+		"dupes": [
+			"Alderaanian Thermoweave"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Mining",
+			"Alderaanian Hypercloth",
+			"Hapani Zeyd-Cloth",
+			"Ithorian Mining"
+		]
+	},
+	"Heavy Anticoncussion": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Durasteel",
+			"ArmaTek Turadium"
+		]
+	},
+	"Heavy Anticoncussion MK-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Heavy Anticoncussion MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Battle",
+			"Kuati Battle"
+		]
+	},
+	"Herloss Enigmatic Force": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Trellised",
+			"Mantellian Military"
+		]
+	},
+	"Huttese Bantha Hide": {
+		"dupes": [
+			"Huttese Leatheris"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Huttese Braided": {
+		"dupes": [
+			"Huttese Raider's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Guardsman's",
+			"Sleheyron Ribbed"
+		]
+	},
+	"Huttese Frilled Leatheris": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Huttese Leatheris": {
+		"dupes": [
+			"Huttese Bantha Hide"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Huttese Pilot's": {
+		"dupes": [
+			"Huttese Synthleather"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Fiber Mesh",
+			"Sleheyron Sector Ranger's"
+		]
+	},
+	"Huttese Raider's": {
+		"dupes": [
+			"Huttese Braided"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Guardsman's",
+			"Sleheyron Ribbed"
+		]
+	},
+	"Huttese Street": {
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Huttese Synthleather": {
+		"dupes": [
+			"Huttese Pilot's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Fiber Mesh",
+			"Sleheyron Sector Ranger's"
+		]
+	},
+	"Huttese Tracker's": {
+		"dupes": [
+			"Huttese Wraidskin"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Huttese Wraidskin": {
+		"dupes": [
+			"Huttese Tracker's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Layered": {
+		"dupes": [
+			"Ithorian Nerf-Herder's"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Layered MK-B": {
+		"dupes": [
+			"Ithorian Padded"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Layered"
+		]
+	},
+	"Ithorian Mining": {
+		"dupes": [
+			"Adarian Mining"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Hypercloth",
+			"Alderaanian Thermoweave",
+			"Hapani Zeyd-Cloth",
+			"Happani Scout's"
+		]
+	},
+	"Ithorian Mining MK-B": {
+		"dupes": [
+			"Adarian Mining MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Nerf-Herder's": {
+		"dupes": [
+			"Ithorian Layered"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Nylite": {
+		"dupes": [
+			"Adarian Nylite"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Nylite MK-B": {
+		"dupes": [
+			"Adarian Nylite MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Padded": {
+		"dupes": [
+			"Ithorian Layered MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Layered"
+		]
+	},
+	"Ithorian Pleated": {
+		"dupes": [
+			"Adarian Pleated"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Ithorian Pleated MK-B": {
+		"dupes": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Merr-Sonn Enigmatic"
+		]
+	},
+	"Kessler Molytex": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Duros Bronzium",
+			"Mabari Battle",
+			"Mabari Duranium",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Kuati Assault": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Assault",
+			"Dantoonian Durasteel",
+			"Dantoonian Zal Alloy",
+			"Kuati Frasium MKII",
+			"Kuati Turadium"
+		]
+	},
+	"Kuati Battle": {
+		"dupes": [
+			"Dantoonian Battle"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Heavy Anticoncussion MKII"
+		]
+	},
+	"Kuati Beryllius MKII": {
+		"dupes": [
+			"Dantoonian Commando"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Artifact Arakyd Industries",
+			"Dantoonian Blastguard",
+			"Kuati Blastguard"
+		]
+	},
+	"Kuati Blastguard": {
+		"dupes": [
+			"Dantoonian Blastguard"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Artifact Arakyd Industries",
+			"Dantoonian Commando",
+			"Kuati Beryllius MKII"
+		]
+	},
+	"Kuati Combat": {
+		"dupes": [
+			"Syncronics Jerba Leather MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Kuati Duranium": {
+		"dupes": [
+			"Dantoonian Duranium",
+			"Dantoonian Fiber Mesh",
+			"Mantellian Sector Ranger"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Callacord MKII"
+		]
+	},
+	"Kuati Fiber Mesh": {
+		"dupes": [
+			"Mantellian Infantry",
+			"Syncronics Sector Ranger's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Echani Wraidskin",
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's"
+		]
+	},
+	"Kuati Flak": {
+		"dupes": [
+			"Syncronics Banded"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Kuati Lacquer Mesh",
+			"Syncronics Riot Queller's"
+		]
+	},
+	"Kuati Frasium MKII": {
+		"dupes": [
+			"Dantoonian Zal Alloy"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Assault",
+			"Dantoonian Durasteel",
+			"Kuati Assault",
+			"Kuati Turadium"
+		]
+	},
+	"Kuati Lacquer Mesh": {
+		"dupes": [
+			"Syncronics Riot Queller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Kuati Flak",
+			"Syncronics Banded"
+		]
+	},
+	"Kuati Patroller's": {
+		"dupes": [
+			"Dantoonian Ribbed"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Patroller's",
+			"Echani Dense",
+			"Echani Pilot's",
+			"Mantellian Guardsman's"
+		]
+	},
+	"Kuati Ribbed": {
+		"dupes": [
+			"Mantellian Plastoid"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plastoid"
+		]
+	},
+	"Kuati Rigorcord": {
+		"dupes": [
+			"Syncronics Callacord MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Kuati Skirmish": {
+		"dupes": [
+			"Syncronics Neo-leather MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Kuati Trellised": {
+		"dupes": [
+			"Syncronics Military"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Kuati Turadium": {
+		"dupes": [
+			"Dantoonian Durasteel"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Assault",
+			"Dantoonian Zal Alloy",
+			"Kuati Assault",
+			"Kuati Frasium MKII"
+		]
+	},
+	"Light Anticoncussion": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Callacord",
+			"Sleheyron Neo-leather",
+			"Sleheyron Rigorcord",
+			"Sleheyron Skirmish"
+		]
+	},
+	"Light Anticoncussion MK-B": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Callacord",
+			"Bonadon Rigorcord"
+		]
+	},
+	"Light Anticoncussion MKII": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Mantellian Rigorcord"
+		]
+	},
+	"Mabari Battle": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Duros Bronzium",
+			"Kessler Molytex",
+			"Mabari Duranium",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Mabari Blastguard": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Duros Bolted",
+			"Duros Plastiform",
+			"Trandoshan Bolted",
+			"Trandoshan Duraplate",
+			"Trandoshan Plastiform"
+		]
+	},
+	"Mabari Duranium": {
+		"dupes": [
+			"Balmorran Duranium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Duros Bronzium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Trandoshan Bronzium"
+		]
+	},
+	"Mabari Patroller's": {
+		"dupes": [
+			"Balmorran Patroller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Duros Desh",
+			"Trandoshan Desh"
+		]
+	},
+	"Mantellian Banded": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Flak",
+			"Dantoonian Neo-leather MKII",
+			"Mantellian Skirmish"
+		]
+	},
+	"Mantellian Braceman's": {
+		"dupes": [
+			"Dantoonian Braceman's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Heavy Anticoncussion MKII",
+			"Dantoonian Turadium MKII",
+			"Mantellian Durasteel"
+		]
+	},
+	"Mantellian Commando": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Beryllius MKII"
+		]
+	},
+	"Mantellian Durasteel": {
+		"dupes": [
+			"Dantoonian Turadium MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Heavy Anticoncussion MKII",
+			"Dantoonian Braceman's",
+			"Mantellian Braceman's"
+		]
+	},
+	"Mantellian Guardsman's": {
+		"dupes": [
+			"Dantoonian Patroller's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Ribbed",
+			"Echani Dense",
+			"Echani Pilot's",
+			"Kuati Patroller's"
+		]
+	},
+	"Mantellian Infantry": {
+		"dupes": [
+			"Kuati Fiber Mesh",
+			"Syncronics Sector Ranger's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Echani Wraidskin",
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's"
+		]
+	},
+	"Mantellian Light Exoskeletal": {
+		"dupes": [
+			"Dantoonian Jerba Leather MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Lacquer Mesh",
+			"Flak MKIV",
+			"Mantellian Riot Queller's"
+		]
+	},
+	"Mantellian Military": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Trellised",
+			"Herloss Enigmatic Force"
+		]
+	},
+	"Mantellian Plasteel": {
+		"dupes": [
+			"Dantoonian Plasteel"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Echani Riveted",
+			"Echani Synthleather",
+			"Gamorrean Pilot's",
+			"Gamorrean Riveted"
+		]
+	},
+	"Mantellian Plastoid": {
+		"dupes": [
+			"Kuati Ribbed"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Plastoid"
+		]
+	},
+	"Mantellian Polyfibe": {
+		"dupes": [
+			"Dantoonian Polyfibe"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Mantellian Rigorcord": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Light Anticoncussion MKII"
+		]
+	},
+	"Mantellian Riot Queller's": {
+		"dupes": [
+			"Dantoonian Lacquer Mesh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Jerba Leather MKII",
+			"Flak MKIV",
+			"Mantellian Light Exoskeletal"
+		]
+	},
+	"Mantellian Sector Ranger": {
+		"dupes": [
+			"Dantoonian Duranium",
+			"Dantoonian Fiber Mesh",
+			"Kuati Duranium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Callacord MKII"
+		]
+	},
+	"Mantellian Skirmish": {
+		"dupes": [
+			"Dantoonian Neo-leather MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Flak",
+			"Mantellian Banded"
+		]
+	},
+	"Mantellian Zal Alloy": {
+		"dupes": [
+			"Dantoonian Frasium MKII"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Blastguard MKIV"
+		]
+	},
+	"Merr-Sonn Enigmatic": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Adarian Double-Stitched MK-B",
+			"Adarian Pleated MK-B",
+			"Cinnagar Aristocrat's",
+			"Cinnagar Demicot",
+			"Cinnagar Expeditionary",
+			"Cinnagar Norris",
+			"Cinnagar Scout's",
+			"Cinnagar Thermoweave",
+			"Ithorian Pleated MK-B"
+		]
+	},
+	"Outlander Proficient": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Outlander Savant"
+		]
+	},
+	"Outlander Savant": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Outlander Proficient"
+		]
+	},
+	"Outlander Steadfast": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Outlander Vigilant": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Refined Efficient": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Exile's MK-2",
+			"Trickster's"
+		]
+	},
+	"Refined Proficient": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Trickster's MK-2",
+			"Wanderer's"
+		]
+	},
+	"Refined Savant": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Exile's",
+			"Wanderer's MK-2"
+		]
+	},
+	"Refined Vigilant": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Resolute",
+			"Stalwart Captain's MK-2"
+		]
+	},
+	"Resolute": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Vigilant"
+		]
+	},
+	"Saladar Systems Enigmatic": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Alderaanian Norris",
+			"Hapani Norris"
+		]
+	},
+	"Sleheyron Banded": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Flak MKII",
+			"Sleheyron Combat",
+			"Sleheyron Flak",
+			"Sleheyron Jerba Leather"
+		]
+	},
+	"Sleheyron Callacord": {
+		"dupes": [
+			"Sleheyron Rigorcord"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Light Anticoncussion",
+			"Sleheyron Neo-leather",
+			"Sleheyron Skirmish"
+		]
+	},
+	"Sleheyron Combat": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Flak MKII",
+			"Sleheyron Banded",
+			"Sleheyron Flak",
+			"Sleheyron Jerba Leather"
+		]
+	},
+	"Sleheyron Fiber Mesh": {
+		"dupes": [
+			"Sleheyron Sector Ranger's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Huttese Pilot's",
+			"Huttese Synthleather"
+		]
+	},
+	"Sleheyron Flak": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Flak MKII",
+			"Sleheyron Banded",
+			"Sleheyron Combat",
+			"Sleheyron Jerba Leather"
+		]
+	},
+	"Sleheyron Guardsman's": {
+		"dupes": [
+			"Sleheyron Ribbed"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Huttese Braided",
+			"Huttese Raider's"
+		]
+	},
+	"Sleheyron Jerba Leather": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Flak MKII",
+			"Sleheyron Banded",
+			"Sleheyron Combat",
+			"Sleheyron Flak"
+		]
+	},
+	"Sleheyron Lacquer Mesh": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Czerka Corps Molytex",
+			"Sleheyron Riot Queller's"
+		]
+	},
+	"Sleheyron Military": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Trellised"
+		]
+	},
+	"Sleheyron Neo-leather": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Light Anticoncussion",
+			"Sleheyron Callacord",
+			"Sleheyron Rigorcord",
+			"Sleheyron Skirmish"
+		]
+	},
+	"Sleheyron Ribbed": {
+		"dupes": [
+			"Sleheyron Guardsman's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Huttese Braided",
+			"Huttese Raider's"
+		]
+	},
+	"Sleheyron Rigorcord": {
+		"dupes": [
+			"Sleheyron Callacord"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Light Anticoncussion",
+			"Sleheyron Neo-leather",
+			"Sleheyron Skirmish"
+		]
+	},
+	"Sleheyron Riot Queller's": {
+		"dupes": [
+			"Czerka Corps Molytex"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Lacquer Mesh"
+		]
+	},
+	"Sleheyron Sector Ranger's": {
+		"dupes": [
+			"Sleheyron Fiber Mesh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Huttese Pilot's",
+			"Huttese Synthleather"
+		]
+	},
+	"Sleheyron Skirmish": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Light Anticoncussion",
+			"Sleheyron Callacord",
+			"Sleheyron Neo-leather",
+			"Sleheyron Rigorcord"
+		]
+	},
+	"Sleheyron Trellised": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Sleheyron Military"
+		]
+	},
+	"SoroSuub Molytex": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"Tionese Battle",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Stalwart Captain's MK-2": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Vigilant"
+		]
+	},
+	"Syncronics Banded": {
+		"dupes": [
+			"Kuati Flak"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Kuati Lacquer Mesh",
+			"Syncronics Riot Queller's"
+		]
+	},
+	"Syncronics Callacord MKII": {
+		"dupes": [
+			"Kuati Rigorcord"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Syncronics Jerba Leather MKII": {
+		"dupes": [
+			"Kuati Combat"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Syncronics Military": {
+		"dupes": [
+			"Kuati Trellised"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Neo-leather MKII",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Syncronics Neo-leather MKII": {
+		"dupes": [
+			"Kuati Skirmish"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Uxiol Mfg Enigmatic Force"
+		]
+	},
+	"Syncronics Riot Queller's": {
+		"dupes": [
+			"Kuati Lacquer Mesh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Kuati Flak",
+			"Syncronics Banded"
+		]
+	},
+	"Syncronics Sector Ranger's": {
+		"dupes": [
+			"Kuati Fiber Mesh",
+			"Mantellian Infantry"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Dantoonian Infantry",
+			"Echani Heavy",
+			"Echani Wraidskin",
+			"Gamorrean Heavy",
+			"Gamorrean Tracker's"
+		]
+	},
+	"Systech Molytex": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bonadon Fiber Mesh",
+			"Bonadon Light Exoskeletal",
+			"Bonadon Sector Ranger's"
+		]
+	},
+	"Tionese Assault": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Frasium",
+			"Tionese Patroller's",
+			"Trandoshan Heavy"
+		]
+	},
+	"Tionese Battle": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Beryllius",
+			"Tionese Turadium"
+		]
+	},
+	"Tionese Beryllius": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Turadium"
+		]
+	},
+	"Tionese Blastguard": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Infantry",
+			"Balmorran Polyfibe",
+			"Duros Laminated",
+			"Tionese Duranium",
+			"Trandoshan Laminated"
+		]
+	},
+	"Tionese Duranium": {
+		"dupes": [
+			"Balmorran Infantry"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Polyfibe",
+			"Duros Laminated",
+			"Tionese Blastguard",
+			"Trandoshan Laminated"
+		]
+	},
+	"Tionese Frasium": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Patroller's",
+			"Trandoshan Heavy"
+		]
+	},
+	"Tionese Patroller's": {
+		"dupes": [
+			"Balmorran Plastoid"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Blastguard MKII-B",
+			"Duros Heavy",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Trandoshan Heavy"
+		]
+	},
+	"Tionese Turadium": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard MKII",
+			"Balmorran Durasteel",
+			"Balmorran Plasteel",
+			"Heavy Anticoncussion MK-B",
+			"SoroSuub Molytex",
+			"Tionese Battle",
+			"Tionese Beryllius"
+		]
+	},
+	"Trandoshan Bolted": {
+		"dupes": [
+			"Trandoshan Plastiform"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Duros Bolted",
+			"Duros Plastiform",
+			"Mabari Blastguard",
+			"Trandoshan Duraplate"
+		]
+	},
+	"Trandoshan Bronzium": {
+		"dupes": [
+			"Duros Bronzium"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Arakyd Industries Commando",
+			"ArmaTek Beryllius",
+			"Balmorran Battle",
+			"Balmorran Duranium",
+			"Kessler Molytex",
+			"Mabari Battle",
+			"Mabari Duranium"
+		]
+	},
+	"Trandoshan Dense": {
+		"dupes": [
+			"Duros Dense"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Trandoshan Desh": {
+		"dupes": [
+			"Duros Desh"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Patroller's",
+			"Mabari Patroller's"
+		]
+	},
+	"Trandoshan Duraplate": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Duros Bolted",
+			"Duros Plastiform",
+			"Mabari Blastguard",
+			"Trandoshan Bolted",
+			"Trandoshan Plastiform"
+		]
+	},
+	"Trandoshan Heavy": {
+		"dupes": [
+			"Duros Heavy"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Braceman's",
+			"Balmorran Heavy Exoskeletal",
+			"Balmorran Plastoid",
+			"Blastguard MKII-B",
+			"Tionese Assault",
+			"Tionese Frasium",
+			"Tionese Patroller's"
+		]
+	},
+	"Trandoshan Laminated": {
+		"dupes": [
+			"Duros Laminated"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Infantry",
+			"Balmorran Polyfibe",
+			"Tionese Blastguard",
+			"Tionese Duranium"
+		]
+	},
+	"Trandoshan Plastiform": {
+		"dupes": [
+			"Trandoshan Bolted"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Balmorran Blastguard",
+			"Duros Bolted",
+			"Duros Plastiform",
+			"Mabari Blastguard",
+			"Trandoshan Duraplate"
+		]
+	},
+	"Trandoshan Plastiplate": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Trandoshan Riveted": {
+		"dupes": [
+			"Duros Riveted"
+		],
+		"pieces": [
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		]
+	},
+	"Trickster's": {
+		"dupes": [
+			"Exile's MK-2"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Efficient"
+		]
+	},
+	"Trickster's MK-2": {
+		"dupes": [
+			"Wanderer's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Proficient"
+		]
+	},
+	"Uxiol Mfg Enigmatic Force": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Bovin Flak MKIV",
+			"Bovin Light Anticoncussion MKII",
+			"Kuati Combat",
+			"Kuati Rigorcord",
+			"Kuati Skirmish",
+			"Kuati Trellised",
+			"Syncronics Callacord MKII",
+			"Syncronics Jerba Leather MKII",
+			"Syncronics Military",
+			"Syncronics Neo-leather MKII"
+		]
+	},
+	"Vigilant Outlander MK-2": {
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Efficient Outlander"
+		]
+	},
+	"Wanderer's": {
+		"dupes": [
+			"Trickster's MK-2"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Proficient"
+		]
+	},
+	"Wanderer's MK-2": {
+		"dupes": [
+			"Exile's"
+		],
+		"pieces": [
+			"head",
+			"chest",
+			"wrists",
+			"hands",
+			"waist",
+			"legs",
+			"feet"
+		],
+		"variants": [
+			"Refined Savant"
+		]
+	}
+}

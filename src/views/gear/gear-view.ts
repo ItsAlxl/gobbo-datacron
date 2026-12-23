@@ -11,7 +11,7 @@ import { PlannerResult } from "./components/planner-result"
 import { ProfileSelect } from "../../components/profile-select"
 import { Collapsible } from "../../components/collapsible"
 import { GenericNumericInput } from "../../components/generic-numeric-input"
-import { findCalcPerc, findCalcRating, setStatExpBase, setStatExpDenom, setStatPercLimit, statCalcFinderK, statCalcFinderPerc, statCalcFinderRating, statExpBase, statExpDenom, statPercLimit } from "./calc-config"
+import { findCalcPerc, findCalcRating, forGameVer, setStatExpBase, setStatExpDenom, setStatPercLimit, statCalcFinderK, statCalcFinderPerc, statCalcFinderRating, statExpBase, statExpDenom, statPercLimit } from "./calc-config"
 
 function selectImplant(e: InputEvent) {
 	const elm = e.currentTarget as HTMLSelectElement
@@ -42,7 +42,7 @@ export function GearView() {
 	return html`
 		<div class="flex flex-col self-stretch">
 			<${Collapsible} tr="faq_calc_config_title">
-				<${LocalizedElement} tr="faq_calc_config_preamble" ctx=${{ ver: "7.9" }}/>
+				<${LocalizedElement} tr="faq_calc_config_preamble" ctx=${{ ver: forGameVer }}/>
 				<div class="flex flex-row items-center justify-center gap-8">
 					<div class="flex flex-col gap-4 max-w-100">
 						<div class="flex flex-row items-end justify-center">

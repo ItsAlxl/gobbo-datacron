@@ -85,7 +85,7 @@ function readEstimateMb(v: number | undefined) {
 function refreshStorageUsage() {
 	navigator.storage.estimate().then(est => {
 		storageUsage.at.value = readEstimateMb(est.usage)
-		storageUsage.perc.value = est.usage && est.quota ? (est.usage / est.quota).toFixed(2) : "??"
+		storageUsage.perc.value = est.usage && est.quota ? (100 * est.usage / est.quota).toFixed(2) : "??"
 	})
 }
 

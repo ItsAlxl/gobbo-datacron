@@ -41,5 +41,4 @@ export function bakeLocaleOptions() {
 
 	if (versionLabel)
 		versionLabel.innerText = "v" + __APP_VERSION__
-
 }

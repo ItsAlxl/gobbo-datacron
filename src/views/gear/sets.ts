@@ -5,9 +5,9 @@ export const SetData = data as Record<GearBodySlotIdent, BodyGear> & {
 	offhand: OffhandGear
 }
 
-export const GearSlots = ["mainhand", "offhand", "head", "chest", "gloves", "boots", "pants"] as const
+export const GearSlots = ["mainhand", "offhand", "head", "chest", "hands", "feet", "legs"] as const
 export type GearSlotIdent = typeof GearSlots[number]
-export const BodyGearSlots = ["head", "chest", "gloves", "boots", "pants"] as const
+export const BodyGearSlots = ["head", "chest", "hands", "feet", "legs"] as const
 export type GearBodySlotIdent = typeof BodyGearSlots[number]
 
 export const TargetStats = ["acc", "alac", "crit"] as const

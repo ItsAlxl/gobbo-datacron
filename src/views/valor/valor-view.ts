@@ -44,8 +44,7 @@ export function ValorView() {
 	const targetTotal = aggregatedValorXp[targetLevel.value - 1] + targetXp.value
 	return html`
 		<div class="grid grid-cols-[repeat(4,auto)] gap-3 place-items-center">
-			<div></div>
-			<${LocalizedElement} tr="valor_lvl"/>
+			<${LocalizedElement} class="col-start-2" tr="valor_lvl"/>
 			<${LocalizedElement} tr="valor_xp"/>
 			<${LocalizedElement} tr="valor_total"/>
 			<${LocalizedElement} tr="valor_current"/>

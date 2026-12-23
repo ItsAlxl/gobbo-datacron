@@ -22,6 +22,10 @@ export function configureLocalization() {
 	setLocale(getStartingLocale())
 }
 
+export function addLocalizationTerm(locale: string, key: string, value: string) {
+	L10N[locale][key] = value
+}
+
 function getStartingLocale() {
 	if (navigator && navigator.languages) {
 		getBestFitLocale(navigator.languages)
